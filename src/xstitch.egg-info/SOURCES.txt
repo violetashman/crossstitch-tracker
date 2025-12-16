@@ -1,0 +1,12 @@
+README.md
+setup.py
+src/xstitch/__init__.py
+src/xstitch/__main__.py
+src/xstitch/cli.py
+src/xstitch/config.py
+src/xstitch/init.py
+src/xstitch.egg-info/PKG-INFO
+src/xstitch.egg-info/SOURCES.txt
+src/xstitch.egg-info/dependency_links.txt
+src/xstitch.egg-info/entry_points.txt
+src/xstitch.egg-info/top_level.txt
